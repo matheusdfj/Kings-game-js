@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kings Game</title>
+</head>
+<body>
+    <div id="main_div">
+        <p id="game_name">Kings Game</p>
+        <p>Game based on "Queens" Linkedin game.</p>
+        <div id="size_div">
+            <input type="radio" name="map_size" value="6">
+            <label for="6x6">6x6</label>
+            <input type="radio" name="map_size" value="7">
+            <label for="7x7">7x7</label>
+            <input type="radio" name="map_size" value="8">
+            <label for="8x8">8x8</label>
+            <input type="radio" name="map_size" value="9">
+            <label for="9x9">9x9</label>
+            <input type="radio" name="map_size" value="10">
+            <label for="10x10">10x10</label>
+        </div>
+        <button id="generate_button" onclick="map_generation()">Generate game</button>
+        <p id="timer">0</p>
+    </div>
+    <div id="game_div">
+    </div>
+</body>
+<script src="main.js"></script>
+</html>
